@@ -1,0 +1,4 @@
+**/*.dup
+**/node_modules/**
+**/.sfdx/**
+**/.sf/**

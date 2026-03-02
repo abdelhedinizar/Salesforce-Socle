@@ -1,0 +1,10 @@
+{
+  "orgName": "Order Management Dev Hub",
+  "edition": "Enterprise",
+  "features": ["Orders"],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

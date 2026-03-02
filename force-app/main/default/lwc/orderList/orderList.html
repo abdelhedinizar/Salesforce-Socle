@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Orders" icon-name="standard:orders">
+        <div class="slds-p-around_medium">
+            <template if:true={isLoading}>
+                <lightning-spinner size="small" alternative-text="Loading orders"></lightning-spinner>
+            </template>
+
+            <lightning-datatable
+                key-field="Id"
+                data={orders}
+                columns={columns}
+                hide-checkbox-column
+                onrowaction={handleRowAction}
+            ></lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

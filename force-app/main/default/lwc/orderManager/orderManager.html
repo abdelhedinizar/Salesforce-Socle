@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Order Management" icon-name="custom:custom63">
+        <div class="slds-p-around_medium">
+            <c-order-form onordersaved={handleOrderSaved}></c-order-form>
+        </div>
+        <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+            <c-order-list
+                orders={orders}
+                is-loading={isLoading}
+                onstatuschange={handleStatusChange}
+            ></c-order-list>
+        </div>
+    </lightning-card>
+</template>
